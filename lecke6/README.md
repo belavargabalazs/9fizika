@@ -1,0 +1,1 @@
+6. lecke animációi
